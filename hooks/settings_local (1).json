@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File I:/ADI_1_0/projetos/05_workflow/comandos/.claude/hooks/dart-check.ps1"
+          },
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File I:/ADI_1_0/projetos/05_workflow/comandos/.claude/hooks/go-check.ps1"
+          }
+        ]
+      }
+    ]
+  }
+}
